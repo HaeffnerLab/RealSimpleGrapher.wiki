@@ -11,7 +11,7 @@ RealSimpleGrapher is a pyqtgraph based live graphing interface that works with L
 * Andrew Jayich group at UCSB
 
 ## Getting started
-#Requirements
+# Requirements
 The grapher requires [LabRAD](https://github.com/labrad/scalabrad) along with python using [pylabrad](https://github.com/labrad/pylabrad) and [pyqtgraph](http://www.pyqtgraph.org/documentation/introduction.html)
 
 We also use Numpy and Scipy
