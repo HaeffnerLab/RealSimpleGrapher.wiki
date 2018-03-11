@@ -14,10 +14,11 @@ RealSimpleGrapher is a pyqtgraph based live graphing interface that works with L
 ### Requirements
 The grapher requires [LabRAD](https://github.com/labrad/scalabrad) along with python using [pylabrad](https://github.com/labrad/pylabrad) and [pyqtgraph](http://www.pyqtgraph.org/documentation/introduction.html)
 
-### installation
-The grapher is simply a graphical server that runs on LabRAD. The best way to get this server is to clone this repository onto your system and run the rsg.py in the main folder directly. Since the server is graphical you should not run it in a node of LabRAD such as the Scalabrad web node.  
 
 We also use Numpy and Scipy
+
+### installation
+The grapher is simply a graphical server that runs on LabRAD. The best way to get this server is to clone this repository onto your system and run the rsg.py in the main folder directly. Since the server is graphical you should not run it in a node of LabRAD such as the Scalabrad web node.  
 
 ## Features
 [DataVault Integration](https://github.com/HaeffnerLab/RealSimpleGrapher/wiki/DataVaultIntegration)
