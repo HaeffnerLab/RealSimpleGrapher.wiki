@@ -15,4 +15,4 @@ RealSimpleGrapher is a pyqtgraph based live graphing interface that works with L
 this should say something
 
 ## Features
-(DataVault Integration)
+[DataVault Integration](https://github.com/HaeffnerLab/RealSimpleGrapher/wiki/DataVaultIntegration)
