@@ -13,3 +13,6 @@ RealSimpleGrapher is a pyqtgraph based live graphing interface that works with L
 ## Getting started
 
 this should say something
+
+## Features
+(DataVault Integration)
