@@ -1,4 +1,15 @@
 Welcome to the RealSimpleGrapher wiki!
 
+## About
 
-this grapher should have a wiki!
+RealSimpleGrapher is a pyqtgraph based live graphing interface that works with LabRAD experimental control using pylabrad. The focus is on simple, fast plotting with integrations for Labrad Datavault and ParameterVault servers.
+
+## Who is using "The Grapher"?
+
+* Hartmut Haeffner group at UC Berkeley
+* Wes Campbell group at UCLA
+* Andrew Jayich group at UCSB
+
+## Getting started
+
+this should say something
