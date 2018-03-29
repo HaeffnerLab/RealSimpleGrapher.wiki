@@ -1,1 +1,1 @@
-not blank
+The grapher allows plotting of datasets from the datavault server.
