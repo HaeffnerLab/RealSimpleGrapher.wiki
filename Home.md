@@ -20,6 +20,9 @@ We also use Numpy and Scipy
 ### installation
 The grapher is simply a graphical server that runs on LabRAD. The best way to get this server is to clone this repository onto your system and run the rsg.py in the main folder directly. Since the server is graphical you should not run it in a node of LabRAD such as the Scalabrad web node.  
 
+### configuration setup
+An example config file is included in the repository as GUIConfig.py.example . Simply delete the .example tag to make it a valid python file and edit away!
+
 ## Features
 [DataVault Integration](https://github.com/HaeffnerLab/RealSimpleGrapher/wiki/DataVaultIntegration)
 
